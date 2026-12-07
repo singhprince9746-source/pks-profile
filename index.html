@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The personal digital profile of Prince Kumar Singh — student, technology enthusiast and lifelong learner from Nepal.">
+  <meta name="theme-color" content="#101c35">
+  <title>Prince Kumar Singh | PKS</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="PKS home"><span class="brand-mark">PKS</span><span>Prince Kumar Singh</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#interests">Interests</a>
+      <a href="#goals">Goals</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="profile-photo" src="profile.jpg" alt="Profile photograph of Prince Kumar Singh">
+      <div class="hero-content">
+        <p class="eyebrow">PERSONAL DIGITAL IDENTITY</p>
+        <div class="hero-monogram" aria-hidden="true">PKS</div>
+        <h1>Prince Kumar Singh</h1>
+        <p class="headline">Student <span>•</span> Future Professional <span>•</span> Lifelong Learner</p>
+        <p class="intro">Curious about science, technology and new ideas. Learning today and building towards tomorrow.</p>
+        <a class="primary-link" href="#about">Explore my profile <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-decoration" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit-core">PKS</div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading"><p class="eyebrow">INTRODUCTION</p><h2>About Me</h2></div>
+      <div class="about-card">
+        <div class="about-symbol">✦</div>
+        <div>
+          <h3>Hello, welcome to my digital space.</h3>
+          <p>I'm Prince Kumar Singh, a Class 12 Science student from Nepal. I enjoy exploring science, learning about technology and discovering useful new ideas. This website is a place to introduce my interests, learning journey and future ambitions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="education">
+      <div class="section-heading"><p class="eyebrow">LEARNING JOURNEY</p><h2>Education</h2></div>
+      <article class="info-card">
+        <span class="card-icon" aria-hidden="true">⌘</span>
+        <div><h3>Class 12 — Science</h3><p>Currently studying Science and continuing to build a strong foundation through learning and practice.</p><span class="tag">Currently studying</span></div>
+      </article>
+      <article class="info-card">
+        <span class="card-icon" aria-hidden="true">⌨</span>
+        <div><h3>Computer Courses</h3><p>Developing computer knowledge and digital skills through coursework and practice.</p><span class="tag">Skills in development</span></div>
+      </article>
+    </section>
+
+    <section class="section" id="interests">
+      <div class="section-heading"><p class="eyebrow">WHAT INSPIRES ME</p><h2>Interests</h2><p class="section-subtitle">Topics that keep me curious and motivated to learn.</p></div>
+      <div class="interest-grid">
+        <article class="interest-card"><span>⚛</span><h3>Science</h3><p>Understanding the world through questions and discovery.</p></article>
+        <article class="interest-card"><span>✧</span><h3>Technology</h3><p>Exploring digital tools and emerging technologies.</p></article>
+        <article class="interest-card"><span>▤</span><h3>Education</h3><p>Learning new things and building knowledge step by step.</p></article>
+        <article class="interest-card"><span>◉</span><h3>Content Creation</h3><p>Interested in creating and sharing useful content.</p></article>
+        <article class="interest-card"><span>⌕</span><h3>New Discoveries</h3><p>Finding new technology, ideas and useful innovations.</p></article>
+      </div>
+    </section>
+
+    <section class="section goals-section" id="goals">
+      <div class="section-heading"><p class="eyebrow">LOOKING AHEAD</p><h2>My Goals</h2></div>
+      <div class="goal-panel">
+        <div class="goal-number">01</div>
+        <div><h3>Build a successful career</h3><p>Keep exploring opportunities and work towards a meaningful professional future.</p></div>
+      </div>
+      <div class="goal-panel">
+        <div class="goal-number">02</div>
+        <div><h3>Continue learning</h3><p>Stay curious, strengthen my knowledge and keep developing useful skills.</p></div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <p class="eyebrow">MY PERSONAL MOTTO</p>
+      <h2>Learning Today.<br><span>Building Tomorrow.</span></h2>
+      <p>Thank you for visiting my profile.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="footer-brand" href="#home"><span class="brand-mark">PKS</span> Prince Kumar Singh</a>
+    <p>Personal profile website · Nepal</p>
+    <p class="copyright">© <span id="year"></span> Prince Kumar Singh</p>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
